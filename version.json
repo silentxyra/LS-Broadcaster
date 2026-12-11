@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.0",
-  "minRequiredVersion": "1.0.0",
+  "latestVersion": "1.0.1",
+  "minRequiredVersion": "1.0.1",
   "mandatory": true,
   "downloadUrl": "https://github.com/silentxyra/LS-Broadcaster/releases/latest/download/LSBroadcaster.exe",
   "notes": "Initial release of LS Broadcaster (v1.0.0)."
