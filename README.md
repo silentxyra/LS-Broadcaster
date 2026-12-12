@@ -2,7 +2,7 @@
 
 A lightweight Windows desktop utility for organizing and sequentially sending predefined messages into GTA V / FiveM / RAGE Multiplayer in-game chat.
 
-<img width="1381" height="872" alt="image" src="https://github.com/user-attachments/assets/228f348f-2a57-4729-81ff-34202215884b" />
+<img width="2720" height="1530" alt="image" src="https://github.com/user-attachments/assets/50f39272-97e6-4fa4-b7f3-8fb590af0d90" />
 
 ---
 
