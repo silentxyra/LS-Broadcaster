@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.0.2",
-  "minRequiredVersion": "1.0.2",
+  "latestVersion": "1.0.3",
+  "minRequiredVersion": "1.0.3",
   "mandatory": true,
   "downloadUrl": "https://github.com/silentxyra/LS-Broadcaster/releases/latest/download/LSBroadcaster.exe",
-  "notes": "Initial release of LS Broadcaster (v1.0.0)."
+  "notes": "What's changed in v1.0.3:\n• Fixed the dashboard sync issue where the hotkey could play a different collection than what was shown on screen.\n• Removed the empty-category fallback so the preview matches the selected filter.\n• Flushes unsaved message edits before leaving Collections or starting playback."
 }
